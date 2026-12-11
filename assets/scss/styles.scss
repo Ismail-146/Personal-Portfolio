@@ -1,0 +1,53 @@
+/**
+ *
+ * Template name: E-Bio - Personal Portfolio HTML Template
+ * Template url: http://project.kri8thm.in/html/ebio/template
+ * Author: Kri8thm (kri8thm.in) <kri8thm@gmail.com>
+ * Version: 1.0.0
+ * Written by: Kri8thm
+ * ---------------------------------------------------------------- */
+
+
+// Configuration
+@import "functions";
+@import "variables";
+@import "mixins/includes";
+
+// Base
+@import "base/root";
+@import "base/reboot";
+
+// Utilities
+@import "utilities/typography";
+@import "utilities/grid";
+@import "utilities/animation";
+
+// Components
+@import "components/loader";
+@import "components/cursor";
+@import "components/card";
+@import "components/button";
+@import "components/forms";
+@import "components/collapses";
+@import "components/modal";
+@import "components/progressbar";
+@import "components/header";
+@import "components/navigation";
+@import "components/intro";
+@import "components/social";
+@import "components/footer";
+
+// Override plugins styles
+@import "components/lenis";
+@import "components/swiper";
+
+// Framework
+@import "framework/core";
+
+// Pages
+@import "framework/about";
+@import "framework/resume";
+@import "framework/service";
+@import "framework/blog";
+@import "framework/portfolio";
+@import "framework/detail";

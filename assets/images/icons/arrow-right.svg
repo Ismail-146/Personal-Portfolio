@@ -1,0 +1,14 @@
+<!-- Line 1 -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="90"
+     height="30"
+     viewBox="0 0 90 30"
+     fill="none">
+
+    <!-- Long right arrow -->
+    <path d="M2 15 H86 M75 4 L86 15 L75 26"
+          stroke="#ffffff"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+</svg>
